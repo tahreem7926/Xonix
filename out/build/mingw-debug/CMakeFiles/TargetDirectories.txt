@@ -1,3 +1,0 @@
-D:/Projects/Xonix/out/build/mingw-debug/CMakeFiles/xonix.dir
-D:/Projects/Xonix/out/build/mingw-debug/CMakeFiles/edit_cache.dir
-D:/Projects/Xonix/out/build/mingw-debug/CMakeFiles/rebuild_cache.dir

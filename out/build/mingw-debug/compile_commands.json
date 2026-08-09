@@ -1,8 +1,0 @@
-[
-{
-  "directory": "D:/Projects/Xonix/out/build/mingw-debug",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\xonix.dir\\main.cpp.obj -c D:\\Projects\\Xonix\\main.cpp",
-  "file": "D:\\Projects\\Xonix\\main.cpp",
-  "output": "CMakeFiles\\xonix.dir\\main.cpp.obj"
-}
-]
