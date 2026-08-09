@@ -11,7 +11,7 @@ A modern C++ remake of the classic arcade game Xonix built with SFML. Capture te
 - Persistent top-5 high scores stored in `scores.txt`
 - Visual and audio assets in `images/` and `sounds/`
 
-##🛠️ Stack
+## 🛠️ Stack
 
 - Language: C++ (C++11 compatible)
 - Framework: SFML 2.5 (graphics, window, audio, network, system)
@@ -67,7 +67,7 @@ cmake --build --preset default
 
 Note: CMakeLists.txt copies the `images/` and `sounds/` folders into the build directory so the executable can find assets at runtime.
 
-##🎮 Controls
+## 🎮 Controls
 
 Single-player (Player 1)
 - Arrow keys — move
@@ -80,7 +80,7 @@ Two-player (Player 2)
 
 Menus: mouse-driven (click buttons).
 
-##👾 Gameplay details
+## 👾 Gameplay details
 
 - Draw trails to enclose and capture territory. Enemies moving through a trail will kill the player who built it.
 - Capturing tiles grants points; special reward logic and power-ups are implemented in the code.
@@ -94,5 +94,3 @@ Menus: mouse-driven (click buttons).
 ## License
 MIT
 ---
-
-What I did: I reviewed the repository files (main.cpp, Theme.h, CMakeLists.txt) and used them to craft the README above with accurate build instructions, controls, and file layout. Next step: paste this content into your README.md in the repo (or tell me if you want a different tone, extra sections like screenshots or a LICENSE snippet, or a shortened/expanded version).
