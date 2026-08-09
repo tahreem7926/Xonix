@@ -1,0 +1,28 @@
+{
+  "configurations": [
+    {
+      "name": "mingw-debug",
+      "generator": "Ninja",
+      "configurationType": "Debug",
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "-DCMAKE_C_COMPILER=C:/msys64/mingw64/bin/gcc.exe -DCMAKE_CXX_COMPILER=C:/msys64/mingw64/bin/g++.exe -DCMAKE_RC_COMPILER=C:/msys64/mingw64/bin/windres.exe -DSFML_DIR=C:/msys64/mingw64/lib/cmake/SFML",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "intelliSenseMode": "windows-gcc-x64",
+      "variables": []
+    },
+    {
+      "name": "mingw-release",
+      "generator": "Ninja",
+      "configurationType": "Release",
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "-DCMAKE_C_COMPILER=C:/msys64/mingw64/bin/gcc.exe -DCMAKE_CXX_COMPILER=C:/msys64/mingw64/bin/g++.exe -DCMAKE_RC_COMPILER=C:/msys64/mingw64/bin/windres.exe -DSFML_DIR=C:/msys64/mingw64/lib/cmake/SFML",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "intelliSenseMode": "windows-gcc-x64",
+      "variables": []
+    }
+  ]
+}
