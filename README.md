@@ -1,6 +1,13 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Xonix: Arcade territory-capture game with enemy AI, two-player mode and persistent high scores.">
+</p>
+
 # Xonix
 
 A modern C++ remake of the classic arcade game Xonix built with SFML. Capture territory by drawing trails, avoid enemies, and compete in single-player or local two-player modes.
+
+<!-- Screenshot: save one as assets/screenshot.png (suggested: a short GIF of gameplay, or the menu and a level),
+     then replace this comment with: <p align="center"><img src="assets/screenshot.png" width="85%" alt="Xonix screenshot"></p> -->
 
 ## Features
 
@@ -94,3 +101,6 @@ Menus: mouse-driven (click buttons).
 ## License
 MIT
 
+---
+
+<p align="center"><sub>Part of the work at <a href="https://github.com/tahreem7926">github.com/tahreem7926</a></sub></p>
